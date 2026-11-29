@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ✏️ EDITA: tu nombre y tu rol, así aparece en la pestaña del navegador -->
+  <title>Alejo Arango | Desarrollo de software</title>
+  <meta name="description" content="Portafolio de Alejo Arango: aprendiz de Análisis y Desarrollo de Software, apps móviles con Flutter y APIs con Node.js.">
+
+  <!-- Fuentes de Google Fonts. Puedes cambiarlas en fonts.google.com -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== MENÚ ===================== -->
+  <header class="menu">
+    <a href="#inicio" class="logo">AA</a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== PORTADA ===================== -->
+    <section id="inicio" class="portada">
+      <p class="saludo">Hola, soy</p>
+      <h1>Alejo Arango</h1>
+      <!-- ✏️ EDITA: una frase que diga qué haces y qué te gusta construir -->
+      <p class="rol">Desarrollo apps móviles con Flutter y APIs con Node.js. Me gusta convertir problemas reales, como el control de las finanzas personales, en software que la gente usa.</p>
+      <div class="botones">
+        <a href="#proyectos" class="boton">Ver mis proyectos</a>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE MÍ ===================== -->
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <!-- ✏️ EDITA: 3 o 4 líneas. Quién eres, qué estudias, qué te motiva y qué buscas -->
+      <p>Soy aprendiz de Análisis y Desarrollo de Software en el SENA (ficha 3230441). Trabajé en equipo en Invexia, una app móvil de finanzas personales, donde construí partes del backend con Node.js y Supabase y estoy desarrollando el frontend en Flutter. Uso Git y GitHub para trabajar en equipo. Busco mi etapa práctica en un equipo donde pueda aportar y seguir aprendiendo.</p>
+    </section>
+
+    <!-- ===================== PROYECTOS ===================== -->
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <div class="proyectos">
+
+        <!-- ---------- PROYECTO 1 ---------- -->
+        <article class="proyecto">
+          <div class="carrusel">
+            <!-- ✏️ CAMBIA estas imágenes por pantallazos reales de Invexia (carpeta img/) y ajusta el alt -->
+            <img src="img/proyecto1-1.svg" alt="Pantalla de inicio de Invexia" class="activa">
+            <img src="img/proyecto1-2.svg" alt="Pantalla de presupuestos de Invexia">
+            <img src="img/proyecto1-3.svg" alt="Pantalla de metas de ahorro de Invexia">
+            <button type="button" class="flecha anterior" aria-label="Imagen anterior">‹</button>
+            <button type="button" class="flecha siguiente" aria-label="Imagen siguiente">›</button>
+          </div>
+          <div class="info">
+            <h3>Invexia</h3>
+            <p><strong>Problema:</strong> mucha gente en Colombia no sabe en qué se le va el dinero y no tiene una herramienta sencilla para controlar sus gastos y ahorrar.</p>
+            <p><strong>Solución:</strong> una app móvil de finanzas personales para registrar transacciones, definir presupuestos con alertas automáticas y fijar metas de ahorro.</p>
+            <p><strong>Mi parte:</strong> construí en el backend la autenticación con JWT, las transacciones, los presupuestos y las metas de ahorro, incluyendo las alertas al llegar al 80 % y al 100 % del presupuesto. Probé cada módulo con Thunder Client y desarrollo el frontend en Flutter.</p>
+            <ul class="etiquetas">
+              <li>Flutter</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Supabase</li><li>JWT</li>
+            </ul>
+            <div class="enlaces">
+              <a href="https://github.com/Hitix610/Invexia" target="_blank">Código</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ---------- PROYECTO 2 ---------- -->
+        <article class="proyecto">
+          <div class="carrusel">
+            <img src="img/proyecto3-1.svg" alt="Pantalla de inicio de este portafolio" class="activa">
+            <img src="img/proyecto3-2.svg" alt="Sección de proyectos de este portafolio">
+            <img src="img/proyecto3-3.svg" alt="Sección de contacto de este portafolio">
+            <button type="button" class="flecha anterior" aria-label="Imagen anterior">‹</button>
+            <button type="button" class="flecha siguiente" aria-label="Imagen siguiente">›</button>
+          </div>
+          <div class="info">
+            <h3>Este portafolio</h3>
+            <p><strong>Problema:</strong> necesitaba mostrar mi trabajo en un solo enlace para mis postulaciones.</p>
+            <p><strong>Solución:</strong> un sitio estático publicado gratis con GitHub Pages.</p>
+            <p><strong>Mi parte:</strong> lo personalicé con mi información y mis proyectos y lo publiqué con Git.</p>
+            <ul class="etiquetas"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="enlaces">
+              <a href="https://github.com/Brandon04207/Brandon04207.github.io" target="_blank">Código</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== HABILIDADES ===================== -->
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <!-- ✏️ EDITA: solo lo que de verdad sabes usar y puedes explicar -->
+      <div class="grupo">
+        <h3>Lo que uso</h3>
+        <ul class="etiquetas grandes">
+          <li>Flutter</li><li>JavaScript</li><li>Node.js y Express</li><li>PostgreSQL</li><li>Supabase</li><li>API REST y JWT</li><li>Git y GitHub</li>
+        </ul>
+      </div>
+      <div class="grupo">
+        <h3>Cómo trabajo</h3>
+        <ul class="etiquetas grandes">
+          <li>Trabajo en equipo</li><li>Pruebas de API con Thunder Client</li><li>Documentación técnica</li><li>Aprendo rápido</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Tienes una vacante de práctica o un proyecto? Escríbeme.</p>
+      <div class="enlaces contacto">
+        <a href="mailto:brandon04207@gmail.com">Correo</a>
+        <a href="https://www.linkedin.com/in/alejo-arango-a86a3b361/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/Brandon04207" target="_blank">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="anio"></span> Alejo Arango · Hecho con HTML, CSS y JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
