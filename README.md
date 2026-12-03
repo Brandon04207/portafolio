@@ -1,3 +1,6 @@
+![Revisar HTML]
+(https://github.com/Brandon04207/portafolio/actions/workflows/revisar.yml/badge.svg)
+
 # Portafolio
 
 Plantilla de portafolio en HTML, CSS y JavaScript, lista para publicar en GitHub Pages.
